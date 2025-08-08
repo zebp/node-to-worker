@@ -1,0 +1,26 @@
+{
+  "name": "node-to-worker",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "typescript": "5.9.2"
+  },
+  "dependencies": {
+    "@commander-js/extra-typings": "^14.0.0",
+    "commander": "^14.0.0",
+    "esbuild": "^0.25.8",
+    "vite": "^7.0.6",
+    "vite-plugin-commonjs": "^0.10.4",
+    "wrangler": "^4.28.0"
+  }
+}
